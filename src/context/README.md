@@ -1,0 +1,2 @@
+- `AuthContext.jsx` — Route API sign in / sign up, token persistence, verifyToken on load, expiry handling.
+- `StoreCountsContext.jsx` — server-backed cart and wishlist (also exports `useCart`/`useWishlist` via the wrapper files).

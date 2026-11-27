@@ -1,0 +1,1 @@
+export default function ErrorMessage({ message = 'Something went wrong. Please try again.' }) { return <div className="alert alert-danger d-flex gap-2 align-items-center" role="alert"><i className="bi bi-exclamation-circle" />{message}</div> }

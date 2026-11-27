@@ -1,0 +1,1 @@
+export default function EmptyState({ icon = 'bi-inbox', title = 'Nothing here yet', message = 'Please check back soon.' }) { return <div className="empty-state"><span><i className={`bi ${icon}`} /></span><h3>{title}</h3><p>{message}</p></div> }
